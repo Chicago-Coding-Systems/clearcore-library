@@ -37,7 +37,6 @@
 #include "EncoderInput.h"
 #include "MotorDriver.h"
 #include "MotorManager.h"
-#include "NvmManager.h"
 #include "SdCardDriver.h"
 #include "SerialDriver.h"
 #include "SerialUsb.h"
@@ -115,9 +114,6 @@ extern SdCardDriver SdCard;
 
 /// System manager
 extern SysManager SysMgr;
-
-/// NVM manager
-extern NvmManager NvmMgr;
 }
 
 using namespace ClearCore;
